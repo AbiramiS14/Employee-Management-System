@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Employee Management System</h1>
+    <div class="form" id="employeeForm">
+        <input type="text" id="name" placeholder="Employee Name" required><br>
+        <input type="number" id="salary" placeholder="Salary" required><br>
+        <input type="text" id="department" placeholder="Department" required><br>
+
+        <hr> 
+
+        <button onclick="addEmployee()">Add Employee</button>
+        <button onclick="lastDelete()">Delete Last (pop)</button>
+        <button onclick="firstDelete()">Delete First (shift)</button>
+        <button onclick="showEmployee()">Show Employees</button>
+        <button onclick="averageSalary()">Average Salary</button>
+
+        <hr>
+
+        <button onclick="loadAPI()">Load API Employees</button>
+    </div>
+    <div id="loading"></div>
+    <div id="output"></div>
+    <script src="script.js"></script>
+</body>
+</html>
